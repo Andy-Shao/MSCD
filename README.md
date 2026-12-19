@@ -190,6 +190,16 @@ L2, where L2 indicates a higher degree of complexity. As for evaluation and adap
 
 [![Dataset](https://img.shields.io/badge/Download-Hugging%20Face-ffcc4d)](https://huggingface.co/datasets/AndyShao90/ReefSet-C)
 
+## Citation
+```text
+@article{shao2026mscd,
+  title={Multi-Shift Consensus Distillation for Single-Model Inference}, 
+  author={Weichuang Shao and Iman Yi Liao and Tomas Henrique Bode Maul and Tissa Chandesa}, 
+  journal={arXiv preprint arXiv:2612.25458},
+  year={2026}
+}
+```
+
 ## Code Reference
 [![Code Reference](https://img.shields.io/badge/Github-HuBERT-blue)](https://github.com/facebookresearch/fairseq/tree/main/examples/hubert)
 [![Code Reference](https://img.shields.io/badge/Github-PANNs-blue)](https://github.com/qiuqiangkong/audioset_tagging_cnn)
