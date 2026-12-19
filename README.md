@@ -4,7 +4,7 @@
 ### Multi-Shift Consensus Distillation for Single-Model Inference
 [![Paper](https://img.shields.io/badge/arXiv-arXiv%202612.25458-b31b1b)](https://arxiv.org/abs/2612.25458)
 ![GitHub License](https://img.shields.io/github/license/Andy-Shao/MSCD)
-![Python](https://img.shields.io/badge/Python-3.13-blue)
+[Python](https://img.shields.io/badge/Python-3.13-blue)
 
 </div>
 
